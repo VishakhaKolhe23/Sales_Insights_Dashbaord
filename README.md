@@ -126,7 +126,7 @@ Interactive slicers allow analysis by:
 
 ## 📷 Dashboard Preview
 
-![Sales Dashboard](./dashboard.png)
+![Sales Dashboard](https://github.com/VishakhaKolhe23/Sales_Insights_Dashbaord/blob/main/Sales_Dashbaord.png)
 
 
 ---
